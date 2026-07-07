@@ -1,0 +1,188 @@
+2026-06-30 08:02:02.164 [INFO] conn: accepted peer=127.A.A.1:50983 fd=10
+2026-06-30 08:02:02.255 [INFO] conn: closed peer=127.A.A.1:50983 fd=10
+2026-06-30 08:02:03.340 [INFO] conn: accepted peer=10.G.CBC.40:42605 fd=9
+2026-06-30 08:02:03.411 [INFO] conn: closed peer=10.G.CBC.40:42605 fd=9
+2026-06-30 08:02:07.044 [INFO] stats: items=168367 used_memory=268332811 mem_limit=268435456 evictions=0 expired_lazy=42008 expired_cycle=14494921 hits=97862852 misses=2462560 sets=15065075 dels=330607 conns=65 uptime_ms=120660044
+2026-06-30 08:02:14.291 [INFO] evict: reclaimed 32 entries trigger_key=sess:2908ddae6b6f91939a08f11319f6d80a used=268434076 limit=268435456
+2026-06-30 08:02:24.889 [INFO] evict: reclaimed 131 entries trigger_key=sess:4c99c77b7a63189b67d94d7a16b40040 used=268434076 limit=268435456
+2026-06-30 08:02:33.053 [INFO] conn: accepted peer=10.G.CBC.40:55767 fd=9
+2026-06-30 08:02:33.223 [INFO] conn: closed peer=10.G.CBC.40:55767 fd=9
+2026-06-30 08:02:34.138 [INFO] evict: reclaimed 130 entries trigger_key=sess:f6b97b1bda15a5d6d9bf549c86f85383 used=268434076 limit=268435456
+2026-06-30 08:02:44.669 [INFO] evict: reclaimed 129 entries trigger_key=sess:e2bd3822fe90357463b0e950d3b7dd90 used=268434076 limit=268435456
+2026-06-30 08:02:54.714 [INFO] evict: reclaimed 129 entries trigger_key=sess:8517c352d2a16f42a6378d06f7c62ede used=268434076 limit=268435456
+2026-06-30 08:03:02.269 [INFO] conn: accepted peer=127.A.A.1:48495 fd=10
+2026-06-30 08:03:02.319 [INFO] conn: closed peer=127.A.A.1:48495 fd=10
+2026-06-30 08:03:03.232 [INFO] conn: accepted peer=10.G.CBC.40:52843 fd=9
+2026-06-30 08:03:03.328 [INFO] conn: closed peer=10.G.CBC.40:52843 fd=9
+2026-06-30 08:03:04.222 [INFO] evict: reclaimed 127 entries trigger_key=sess:b83c8c60f0e893240a53d09456536ef3 used=268434076 limit=268435456
+2026-06-30 08:03:07.048 [INFO] stats: items=168849 used_memory=268434076 mem_limit=268435456 evictions=716 expired_lazy=43401 expired_cycle=14501957 hits=97922557 misses=2482180 sets=15075849 dels=330769 conns=67 uptime_ms=120720048
+2026-06-30 08:03:14.884 [INFO] evict: reclaimed 126 entries trigger_key=sess:bdf4f578f1ed016b9a99e9a5b0a948e3 used=268434076 limit=268435456
+2026-06-30 08:03:22.846 [WARN] cmd: slow command SET took 13ms peer=127.A.A.1:42218
+2026-06-30 08:03:24.825 [INFO] evict: reclaimed 126 entries trigger_key=sess:86b3b2cddd0f2c2787f330990309f1ac used=268434076 limit=268435456
+2026-06-30 08:03:31.756 [WARN] cmd: slow command SET took 11ms peer=127.A.A.1:58572
+2026-06-30 08:03:33.393 [INFO] conn: accepted peer=10.G.CBC.40:53697 fd=12
+2026-06-30 08:03:33.464 [INFO] conn: closed peer=10.G.CBC.40:53697 fd=12
+2026-06-30 08:03:34.835 [INFO] evict: reclaimed 125 entries trigger_key=sess:f3d37821975cd997478229ee456581de used=268434076 limit=268435456
+2026-06-30 08:03:44.898 [INFO] evict: reclaimed 124 entries trigger_key=sess:e78b6ea743c9bb5b10a542eec46a88fa used=268434076 limit=268435456
+2026-06-30 08:03:54.287 [INFO] evict: reclaimed 123 entries trigger_key=sess:7c164b4820c1a773910b52bfdca03a6c used=268434076 limit=268435456
+2026-06-30 08:04:02.315 [INFO] conn: accepted peer=127.A.A.1:59757 fd=10
+2026-06-30 08:04:02.426 [INFO] conn: closed peer=127.A.A.1:59757 fd=10
+2026-06-30 08:04:03.350 [INFO] conn: accepted peer=10.G.CBC.40:51242 fd=9
+2026-06-30 08:04:03.485 [INFO] conn: closed peer=10.G.CBC.40:51242 fd=9
+2026-06-30 08:04:04.448 [INFO] evict: reclaimed 122 entries trigger_key=sess:2c2185ec00ccef675be98471b2484ff6 used=268434076 limit=268435456
+2026-06-30 08:04:07.057 [INFO] stats: items=169387 used_memory=268434076 mem_limit=268435456 evictions=1460 expired_lazy=44923 expired_cycle=14508890 hits=97982941 misses=2503396 sets=15086733 dels=330931 conns=64 uptime_ms=120780057
+2026-06-30 08:04:07.869 [WARN] cmd: slow command SET took 21ms peer=127.A.A.1:54606
+2026-06-30 08:04:14.408 [INFO] evict: reclaimed 121 entries trigger_key=sess:961c9071704b08369ada7f2700193db2 used=268434076 limit=268435456
+2026-06-30 08:04:21.443 [INFO] conn: closed peer=127.A.A.1:42877 fd=6
+2026-06-30 08:04:21.513 [INFO] conn: accepted peer=127.A.A.1:47573 fd=6
+2026-06-30 08:04:23.148 [WARN] cmd: slow command SET took 15ms peer=127.A.A.1:58528
+2026-06-30 08:04:23.274 [WARN] cmd: slow command SET took 16ms peer=127.A.A.1:42044
+2026-06-30 08:04:24.512 [INFO] evict: reclaimed 120 entries trigger_key=sess:7d070a497056d2866dbc7458656f7af9 used=268434076 limit=268435456
+2026-06-30 08:04:33.115 [INFO] conn: accepted peer=10.G.CBC.40:48059 fd=9
+2026-06-30 08:04:33.275 [INFO] conn: closed peer=10.G.CBC.40:48059 fd=9
+2026-06-30 08:04:34.183 [INFO] evict: reclaimed 120 entries trigger_key=sess:27dfb7ad053355c7d9289ec5540b840b used=268434076 limit=268435456
+2026-06-30 08:04:44.691 [INFO] evict: reclaimed 118 entries trigger_key=sess:2113b523d5d47921883aee7c2c86e7bf used=268434076 limit=268435456
+2026-06-30 08:04:54.432 [INFO] evict: reclaimed 118 entries trigger_key=sess:f79407b50d40766325bd7cc14afe9a67 used=268434076 limit=268435456
+2026-06-30 08:05:02.224 [INFO] conn: accepted peer=127.A.A.1:52355 fd=10
+2026-06-30 08:05:02.333 [INFO] conn: closed peer=127.A.A.1:52355 fd=10
+2026-06-30 08:05:03.333 [INFO] conn: accepted peer=10.G.CBC.40:49935 fd=9
+2026-06-30 08:05:03.459 [INFO] conn: closed peer=10.G.CBC.40:49935 fd=9
+2026-06-30 08:05:04.216 [INFO] evict: reclaimed 117 entries trigger_key=sess:05cdf6bcaf378d4a7d77c2c291236794 used=268434077 limit=268435456
+2026-06-30 08:05:07.059 [INFO] stats: items=169930 used_memory=268434076 mem_limit=268435456 evictions=2173 expired_lazy=46450 expired_cycle=14515846 hits=98043325 misses=2524612 sets=15097617 dels=331093 conns=66 uptime_ms=120840059
+2026-06-30 08:05:14.891 [INFO] evict: reclaimed 116 entries trigger_key=sess:9633ea1ba3f491b32c66c70a1708dfe7 used=268434076 limit=268435456
+2026-06-30 08:05:24.112 [INFO] evict: reclaimed 115 entries trigger_key=sess:72305328ee53c2a9a017c2930644a660 used=268434076 limit=268435456
+2026-06-30 08:05:25.450 [WARN] cmd: slow command SET took 11ms peer=127.A.A.1:47588
+2026-06-30 08:05:33.080 [INFO] conn: accepted peer=10.G.CBC.40:38917 fd=9
+2026-06-30 08:05:33.259 [INFO] conn: closed peer=10.G.CBC.40:38917 fd=9
+2026-06-30 08:05:34.258 [INFO] evict: reclaimed 114 entries trigger_key=sess:f04cd35c994ba03c307604e5a8f899ee used=268434076 limit=268435456
+2026-06-30 08:05:44.485 [INFO] evict: reclaimed 113 entries trigger_key=sess:1f81d0bcb45a64a08d3e30f21af0a76e used=268434076 limit=268435456
+2026-06-30 08:05:49.467 [WARN] cmd: slow command SET took 13ms peer=127.A.A.1:55814
+2026-06-30 08:05:54.283 [INFO] evict: reclaimed 112 entries trigger_key=sess:00826d86ee49787cc10145b947186a94 used=268434076 limit=268435456
+2026-06-30 10:00:02.341 [INFO] conn: accepted peer=127.A.A.1:50416 fd=10
+2026-06-30 10:00:02.456 [INFO] conn: closed peer=127.A.A.1:50416 fd=10
+2026-06-30 10:00:03.272 [INFO] conn: accepted peer=10.G.CBC.40:43244 fd=9
+2026-06-30 10:00:03.442 [INFO] conn: closed peer=10.G.CBC.40:43244 fd=9
+2026-06-30 10:00:07.064 [INFO] stats: items=194648 used_memory=188433361 mem_limit=268435456 evictions=9261 expired_lazy=242301 expired_cycle=15408058 hits=104987485 misses=4964452 sets=16349277 dels=349723 conns=63 uptime_ms=127740064
+2026-06-30 10:00:33.290 [INFO] conn: accepted peer=10.G.CBC.40:49881 fd=9
+2026-06-30 10:00:33.453 [INFO] conn: closed peer=10.G.CBC.40:49881 fd=9
+2026-06-30 10:00:57.971 [WARN] cmd: slow command SET took 17ms peer=127.A.A.1:42842
+2026-06-30 10:01:02.302 [INFO] conn: accepted peer=127.A.A.1:47432 fd=10
+2026-06-30 10:01:02.364 [INFO] conn: closed peer=127.A.A.1:47432 fd=10
+2026-06-30 10:01:03.249 [INFO] conn: accepted peer=10.G.CBC.40:51733 fd=9
+2026-06-30 10:01:03.427 [INFO] conn: closed peer=10.G.CBC.40:51733 fd=9
+2026-06-30 10:01:07.070 [INFO] stats: items=194654 used_memory=187381227 mem_limit=268435456 evictions=9261 expired_lazy=244053 expired_cycle=15416039 hits=105047869 misses=4985668 sets=16360161 dels=349885 conns=65 uptime_ms=127800070
+2026-06-30 10:01:31.962 [WARN] cmd: slow command SET took 15ms peer=127.A.A.1:48098
+2026-06-30 10:01:33.100 [INFO] conn: accepted peer=10.G.CBC.40:43929 fd=12
+2026-06-30 10:01:33.227 [INFO] conn: closed peer=10.G.CBC.40:43929 fd=12
+2026-06-30 10:02:02.335 [INFO] conn: accepted peer=127.A.A.1:51080 fd=10
+2026-06-30 10:02:02.382 [INFO] conn: closed peer=127.A.A.1:51080 fd=10
+2026-06-30 10:02:03.197 [INFO] conn: accepted peer=10.G.CBC.40:38977 fd=9
+2026-06-30 10:02:03.308 [INFO] conn: closed peer=10.G.CBC.40:38977 fd=9
+2026-06-30 10:02:07.079 [INFO] stats: items=190165 used_memory=176792094 mem_limit=268435456 evictions=9261 expired_lazy=247762 expired_cycle=15422011 hits=105098157 misses=5023140 sets=16365966 dels=349972 conns=67 uptime_ms=127860079
+2026-06-30 10:02:13.502 [WARN] conn: protocol error from 127.A.A.1:53988: line too long
+2026-06-30 10:02:13.503 [INFO] conn: closed peer=127.A.A.1:53988 fd=13
+2026-06-30 10:02:33.385 [INFO] conn: accepted peer=10.G.CBC.40:50767 fd=9
+2026-06-30 10:02:33.555 [INFO] conn: closed peer=10.G.CBC.40:50767 fd=9
+2026-06-30 10:03:02.203 [INFO] conn: accepted peer=127.A.A.1:55338 fd=10
+2026-06-30 10:03:02.253 [INFO] conn: closed peer=127.A.A.1:55338 fd=10
+2026-06-30 10:03:03.166 [INFO] conn: accepted peer=10.G.CBC.40:39027 fd=9
+2026-06-30 10:03:03.331 [INFO] conn: closed peer=10.G.CBC.40:39027 fd=9
+2026-06-30 10:03:07.085 [INFO] stats: items=180887 used_memory=155328345 mem_limit=268435456 evictions=9261 expired_lazy=254038 expired_cycle=15425014 hits=105133430 misses=5082667 sets=16365966 dels=349972 conns=64 uptime_ms=127920085
+2026-06-30 10:03:21.174 [INFO] conn: closed peer=127.A.A.1:40090 fd=6
+2026-06-30 10:03:21.230 [INFO] conn: accepted peer=127.A.A.1:53645 fd=6
+2026-06-30 10:03:33.214 [INFO] conn: accepted peer=10.G.CBC.40:52960 fd=9
+2026-06-30 10:03:33.343 [INFO] conn: closed peer=10.G.CBC.40:52960 fd=9
+2026-06-30 10:04:02.221 [INFO] conn: accepted peer=127.A.A.1:38876 fd=10
+2026-06-30 10:04:02.291 [INFO] conn: closed peer=127.A.A.1:38876 fd=10
+2026-06-30 10:04:03.380 [INFO] conn: accepted peer=10.G.CBC.40:50287 fd=12
+2026-06-30 10:04:03.542 [INFO] conn: closed peer=10.G.CBC.40:50287 fd=12
+2026-06-30 10:04:07.087 [INFO] stats: items=172061 used_memory=133937478 mem_limit=268435456 evictions=9261 expired_lazy=260713 expired_cycle=15427165 hits=105163964 misses=5146933 sets=16365966 dels=349972 conns=66 uptime_ms=127980087
+2026-06-30 10:04:33.280 [INFO] conn: accepted peer=10.G.CBC.40:46644 fd=9
+2026-06-30 10:04:33.425 [INFO] conn: closed peer=10.G.CBC.40:46644 fd=9
+2026-06-30 10:05:02.151 [INFO] conn: accepted peer=127.A.A.1:48229 fd=10
+2026-06-30 10:05:02.195 [INFO] conn: closed peer=127.A.A.1:48229 fd=10
+2026-06-30 10:05:03.284 [INFO] conn: accepted peer=10.G.CBC.40:53766 fd=9
+2026-06-30 10:05:03.406 [INFO] conn: closed peer=10.G.CBC.40:53766 fd=9
+2026-06-30 10:05:07.093 [INFO] stats: items=163666 used_memory=112663481 mem_limit=268435456 evictions=9261 expired_lazy=267734 expired_cycle=15428539 hits=105189757 misses=5215940 sets=16365966 dels=349972 conns=63 uptime_ms=128040093
+2026-06-30 10:05:33.162 [INFO] conn: accepted peer=10.G.CBC.40:54923 fd=9
+2026-06-30 10:05:33.339 [INFO] conn: closed peer=10.G.CBC.40:54923 fd=9
+2026-06-30 10:06:02.102 [INFO] conn: accepted peer=127.A.A.1:45169 fd=10
+2026-06-30 10:06:02.217 [INFO] conn: closed peer=127.A.A.1:45169 fd=10
+2026-06-30 10:06:03.391 [INFO] conn: accepted peer=10.G.CBC.40:56318 fd=9
+2026-06-30 10:06:03.515 [INFO] conn: closed peer=10.G.CBC.40:56318 fd=9
+2026-06-30 10:06:07.094 [INFO] stats: items=155681 used_memory=91636827 mem_limit=268435456 evictions=9261 expired_lazy=274985 expired_cycle=15429273 hits=105211308 misses=5289189 sets=16365966 dels=349972 conns=65 uptime_ms=128100094
+2026-06-30 10:06:33.247 [INFO] conn: accepted peer=10.G.CBC.40:41060 fd=12
+2026-06-30 10:06:33.352 [INFO] conn: closed peer=10.G.CBC.40:41060 fd=12
+2026-06-30 10:07:02.190 [INFO] conn: accepted peer=127.A.A.1:45621 fd=10
+2026-06-30 10:07:02.279 [INFO] conn: closed peer=127.A.A.1:45621 fd=10
+2026-06-30 10:07:03.316 [INFO] conn: accepted peer=10.G.CBC.40:52435 fd=9
+2026-06-30 10:07:03.380 [INFO] conn: closed peer=10.G.CBC.40:52435 fd=9
+2026-06-30 10:07:07.099 [INFO] stats: items=148085 used_memory=71511116 mem_limit=268435456 evictions=9261 expired_lazy=281973 expired_cycle=15429881 hits=105232164 misses=5363133 sets=16365966 dels=349972 conns=67 uptime_ms=128160099
+2026-06-30 10:07:33.377 [INFO] conn: accepted peer=10.G.CBC.40:46395 fd=9
+2026-06-30 10:07:33.508 [INFO] conn: closed peer=10.G.CBC.40:46395 fd=9
+2026-06-30 10:08:02.189 [INFO] conn: accepted peer=127.A.A.1:48219 fd=10
+2026-06-30 10:08:02.308 [INFO] conn: closed peer=127.A.A.1:48219 fd=10
+2026-06-30 10:08:03.302 [INFO] conn: accepted peer=10.G.CBC.40:59345 fd=9
+2026-06-30 10:08:03.479 [INFO] conn: closed peer=10.G.CBC.40:59345 fd=9
+2026-06-30 10:08:07.106 [INFO] stats: items=140860 used_memory=52367348 mem_limit=268435456 evictions=9261 expired_lazy=288620 expired_cycle=15430459 hits=105253020 misses=5437077 sets=16365966 dels=349972 conns=64 uptime_ms=128220106
+2026-06-30 10:08:07.125 [INFO] conn: closed peer=127.A.A.1:48919 fd=8
+2026-06-30 10:08:07.176 [INFO] conn: accepted peer=127.A.A.1:50027 fd=8
+2026-06-30 10:08:33.098 [INFO] conn: accepted peer=10.G.CBC.40:53853 fd=9
+2026-06-30 10:08:33.263 [INFO] conn: closed peer=10.G.CBC.40:53853 fd=9
+2026-06-30 10:09:02.339 [INFO] conn: accepted peer=127.A.A.1:58820 fd=10
+2026-06-30 10:09:02.408 [INFO] conn: closed peer=127.A.A.1:58820 fd=10
+2026-06-30 10:09:03.145 [INFO] conn: accepted peer=10.G.CBC.40:59904 fd=12
+2026-06-30 10:09:03.289 [INFO] conn: closed peer=10.G.CBC.40:59904 fd=12
+2026-06-30 10:09:07.108 [INFO] stats: items=133987 used_memory=34157609 mem_limit=268435456 evictions=9261 expired_lazy=294943 expired_cycle=15431008 hits=105273876 misses=5511021 sets=16365966 dels=349972 conns=66 uptime_ms=128280108
+2026-06-30 10:09:33.277 [INFO] conn: accepted peer=10.G.CBC.40:44359 fd=9
+2026-06-30 10:09:33.372 [INFO] conn: closed peer=10.G.CBC.40:44359 fd=9
+2026-06-30 10:10:02.147 [INFO] conn: accepted peer=127.A.A.1:49918 fd=10
+2026-06-30 10:10:02.190 [INFO] conn: closed peer=127.A.A.1:49918 fd=10
+2026-06-30 10:10:03.113 [INFO] conn: accepted peer=10.G.CBC.40:53088 fd=9
+2026-06-30 10:10:03.178 [INFO] conn: closed peer=10.G.CBC.40:53088 fd=9
+2026-06-30 10:10:07.116 [INFO] stats: items=127450 used_memory=16836337 mem_limit=268435456 evictions=9261 expired_lazy=300957 expired_cycle=15431531 hits=105294732 misses=5584965 sets=16365966 dels=349972 conns=63 uptime_ms=128340116
+2026-06-30 10:10:33.274 [INFO] conn: accepted peer=10.G.CBC.40:42786 fd=9
+2026-06-30 10:10:33.432 [INFO] conn: closed peer=10.G.CBC.40:42786 fd=9
+2026-06-30 10:11:02.146 [INFO] conn: accepted peer=127.A.A.1:46598 fd=10
+2026-06-30 10:11:02.214 [INFO] conn: closed peer=127.A.A.1:46598 fd=10
+2026-06-30 10:11:03.260 [INFO] conn: accepted peer=10.G.CBC.40:39534 fd=9
+2026-06-30 10:11:03.345 [INFO] conn: closed peer=10.G.CBC.40:39534 fd=9
+2026-06-30 10:11:07.125 [INFO] stats: items=121232 used_memory=360175 mem_limit=268435456 evictions=9261 expired_lazy=306678 expired_cycle=15432029 hits=105315588 misses=5658909 sets=16365966 dels=349972 conns=65 uptime_ms=128400125
+2026-06-30 10:11:33.269 [INFO] conn: accepted peer=10.G.CBC.40:50209 fd=12
+2026-06-30 10:11:33.409 [INFO] conn: closed peer=10.G.CBC.40:50209 fd=12
+2026-06-30 10:12:02.183 [INFO] conn: accepted peer=127.A.A.1:44004 fd=10
+2026-06-30 10:12:02.268 [INFO] conn: closed peer=127.A.A.1:44004 fd=10
+2026-06-30 10:12:03.386 [INFO] conn: accepted peer=10.G.CBC.40:51886 fd=9
+2026-06-30 10:12:03.540 [INFO] conn: closed peer=10.G.CBC.40:51886 fd=9
+2026-06-30 10:12:07.127 [INFO] stats: items=115317 used_memory=18446744073694239513 mem_limit=268435456 evictions=9261 expired_lazy=312120 expired_cycle=15432502 hits=105336444 misses=5732853 sets=16365966 dels=349972 conns=67 uptime_ms=128460127
+2026-06-30 10:12:33.382 [INFO] conn: accepted peer=10.G.CBC.40:43251 fd=9
+2026-06-30 10:12:33.550 [INFO] conn: closed peer=10.G.CBC.40:43251 fd=9
+2026-06-30 10:12:51.209 [INFO] main: kvcached 1.4.2 starting pid=21847
+2026-06-30 10:12:51.210 [INFO] config: listen=0.0.0.0:7601 mem_limit_bytes=268435456 max_value_bytes=1048576 expire_cycle_ms=100 expire_cycle_buckets=128 stats_log_ms=60000 max_conns=1024 log_level=info
+2026-06-30 10:12:51.211 [INFO] server: listening on 0.0.0.0:7601 fd=3
+2026-06-30 10:12:52.650 [INFO] conn: accepted peer=127.A.A.1:46376 fd=5
+2026-06-30 10:12:53.018 [INFO] conn: accepted peer=127.A.A.1:46372 fd=6
+2026-06-30 10:12:54.678 [INFO] conn: accepted peer=127.A.A.1:53212 fd=7
+2026-06-30 10:12:55.261 [INFO] conn: accepted peer=127.A.A.1:40878 fd=8
+2026-06-30 10:12:56.894 [INFO] conn: accepted peer=127.A.A.1:41131 fd=9
+2026-06-30 10:12:57.313 [INFO] conn: accepted peer=127.A.A.1:52587 fd=10
+2026-06-30 10:12:58.691 [INFO] conn: accepted peer=127.A.A.1:55687 fd=11
+2026-06-30 10:12:59.390 [INFO] conn: accepted peer=127.A.A.1:53414 fd=12
+2026-06-30 10:13:02.296 [INFO] conn: accepted peer=127.A.A.1:41015 fd=10
+2026-06-30 10:13:02.359 [INFO] conn: closed peer=127.A.A.1:41015 fd=10
+2026-06-30 10:13:03.336 [INFO] conn: accepted peer=10.G.CBC.40:41004 fd=9
+2026-06-30 10:13:03.508 [INFO] conn: closed peer=10.G.CBC.40:41004 fd=9
+2026-06-30 10:13:33.089 [INFO] conn: accepted peer=10.G.CBC.40:46583 fd=9
+2026-06-30 10:13:33.154 [INFO] conn: closed peer=10.G.CBC.40:46583 fd=9
+2026-06-30 10:13:51.131 [INFO] stats: items=21915 used_memory=31615632 mem_limit=268435456 evictions=0 expired_lazy=5 expired_cycle=551 hits=17019 misses=58621 sets=23631 dels=158 conns=64 uptime_ms=60131
+2026-06-30 10:14:02.315 [INFO] conn: accepted peer=127.A.A.1:51828 fd=10
+2026-06-30 10:14:02.409 [INFO] conn: closed peer=127.A.A.1:51828 fd=10
+2026-06-30 10:14:03.054 [INFO] conn: accepted peer=10.G.CBC.40:55648 fd=12
+2026-06-30 10:14:03.169 [INFO] conn: closed peer=10.G.CBC.40:55648 fd=12
+2026-06-30 10:14:33.149 [INFO] conn: accepted peer=10.G.CBC.40:38059 fd=9
+2026-06-30 10:14:33.279 [INFO] conn: closed peer=10.G.CBC.40:38059 fd=9
+2026-06-30 10:14:51.136 [INFO] stats: items=41348 used_memory=59769188 mem_limit=268435456 evictions=0 expired_lazy=21 expired_cycle=2117 hits=37510 misses=112530 sets=45786 dels=314 conns=66 uptime_ms=120136
+2026-06-30 10:15:02.322 [INFO] conn: accepted peer=127.A.A.1:43787 fd=10
+2026-06-30 10:15:02.399 [INFO] conn: closed peer=127.A.A.1:43787 fd=10
+2026-06-30 10:15:03.079 [INFO] conn: accepted peer=10.G.CBC.40:52560 fd=9
+2026-06-30 10:15:03.217 [INFO] conn: closed peer=10.G.CBC.40:52560 fd=9
